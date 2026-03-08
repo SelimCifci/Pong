@@ -97,6 +97,8 @@ function love.load()
 		vsync = true,
 	}
 
+    love.mouse.setVisible(false)
+
 	-- Change filter to make everything look pixelated
 	love.graphics.setDefaultFilter("nearest", "nearest")
 	push:setupScreen(VIRTUAL_WIDTH, VIRTUAL_HEIGHT, WIDTH, HEIGHT, settings)
